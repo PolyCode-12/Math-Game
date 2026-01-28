@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.Calculate{
+    width: 500px;
+    height: 300px;
+    background-color: rgba(99, 90, 90, 0.253);
+    box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.61);
+    font-size: 100px;
+    font-weight: bold;
+      color: #fff;
+  color: #fff;
+  text-shadow:
+      0 0 7px #000000,
+      0 0 10px #2e2a2a,
+      0 0 21px #000000,
+      0 0 42px rgb(19, 17, 17),
+      0 0 82px rgb(36, 32, 32),
+      0 0 92px rgb(22, 20, 20),
+      0 0 102px rgb(83, 79, 79),
+      0 0 151px rgb(85, 80, 80);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    transition: 1s;
+    border-radius: 10px;
+}
+
+
+
+.main{
+    width: 100%;
+    height: 1000px;
+    background-image:url(./png/164831-geometry-mathematics-atmosphere-bird-dusk-1920x1080.png);
+    background-repeat: no-repeat;
+    background-size: cover ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.score-box{
+    width: 500px;
+    height: 60px;
+    background-color: #ffffff34;
+    border-radius: 10px;
+    box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.61);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    font-size: 30px;
+    font-weight: bold;
+  background-image: linear-gradient(to left, rgb(69, 106, 209), rgb(255, 255, 28));
+  color: transparent;
+  -webkit-background-clip: text;  
+  background-clip: text; 
+}
+
+.score-value{
+    display: flex;
+}
+
+
+.calculet-input{
+    width: 500px;
+    height: 48px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: #ffffff1c;  
+    display: flex;
+    justify-content: center;
+}
+
+.text{
+    width: 300px;
+    background-color: #ffffff10;
+    text-align: center;
+    border:none;
+    border-radius: 10px;
+    font-size: 40px;
+    color: #f7e7e7;
+    font-weight: bold;
+}
+.btn{
+    margin-left: 5px;
+}
+
+.sbm-img{
+width: 30px;
+}
+
+.Calculate> .btn{
+    width: 90px;
+}
+
+.display{
+    display: none;
+}

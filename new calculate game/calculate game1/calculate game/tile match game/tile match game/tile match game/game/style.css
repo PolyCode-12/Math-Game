@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 800px;
+    height: 800px;
+    background-color:bisque;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.games-box{
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px;
+    gap: 30px;
+    display: grid;
+    
+}
+.games-box img{
+width: 100%;
+height: 100%;
+}
+
+.games-box div{
+    cursor:grab;
+    border: 1px solid black;
+    background-color: aqua;
+}
+
+.img-behind{
+  
+    transform: rotateX(90deg);
+background-color: aqua;
+}
+
+.img-front{
+  cursor:grabbing;
+    transform: rotateX(0deg);
+    transition: transform 0.2s;
+}
+
+.display{
+  cursor:grabbing;
+    transform: rotateX(0deg);
+    transition: transform 0.2s;
+}
